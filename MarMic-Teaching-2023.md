@@ -63,7 +63,7 @@ ls
 ```
 
 You should have 10 files for each alignment (30 files in total).
-$$\color{violet}{How}$$ do you count how many files you have for each alignment?  
+\color{violet}{How} do you count how many files you have for each alignment?  
 
 
 
