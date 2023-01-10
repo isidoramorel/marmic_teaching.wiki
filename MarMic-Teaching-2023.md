@@ -32,6 +32,6 @@ aliview output/align/soxb_mafft_aligned.fa output/align/reca_mafft_aligned.fa ou
 ```
 Let's discuss:
 * How do the different alignments look? Try to describe them.
-* How do the alignments differ and why?
+* How do the alignments differ? What do you think is the biological explanation behind the differences?
 * Which alignment do you think will produce a better tree and why?  
 
