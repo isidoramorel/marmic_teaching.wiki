@@ -62,9 +62,13 @@ cd output/iqtree
 ls
 ```
 
-* You should have 10 files for each alignment (30 files in total). (How do you count how many files you have for each alignment?)
+You should have 10 files for each alignment (30 files in total). (How do you count how many files you have for each alignment?)
 * Chose one of the three alignments (16s, soxb or reca) and:
-  * Open the `.treefile` , `.iqtree` and `.log`
+  * Skim through the `.treefile` and `.iqtree`  files (use `cat` , `nano` , `less` , etc) 
+
+
+
+    * Open the `.treefile` , `.iqtree` and `.log`
 
 
 
