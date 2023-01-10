@@ -10,7 +10,7 @@ cd tree-tutorial #enter new directory
 Copy the input directory with the selected sequences that we chose for you
 
 ```
-cp -r /bioinf/courses/marmic-bioinf-intro/week1/trees/input .
+cp -r /bioinf/courses/marmic-bioinf-intro/week1/tree-tutorial/input .
 ls -R #check that directory with files were copied
 ```
 You should see three fasta (`.fna`) files in the `input` directory: a set of RecA sequences, a set of SoxB sequences, and a set of 16S sequences. These were extracted from a set of MAGs of lucinid clam symbionts.
