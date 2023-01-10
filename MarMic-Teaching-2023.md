@@ -22,7 +22,7 @@ mkdir output/align #create a directory inside the output directory to store your
 
 mafft --maxiterate 1000 --localpair --thread 4 input/soxb_extraction.fna > output/align/soxb_mafft_aligned.fa #align the SoxB sequences
 mafft --maxiterate 1000 --localpair --thread 4 input/reca_extraction.fna > output/align/reca_mafft_aligned.fa #align the RecA sequences
-mafft --maxiterate 1000 --localpair --thread 4 input/r16s_extraction.fna > output/align/16s_mafft_aligned.fa #align the 16S rDNA sequences
+mafft --maxiterate 1000 --localpair --thread 4 input/16s_extraction.fna > output/align/16s_mafft_aligned.fa #align the 16S rDNA sequences
 ```
 
 Visualize your alignments in Aliview
