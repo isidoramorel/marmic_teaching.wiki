@@ -93,11 +93,13 @@ Now for the moment of truth:
 
 <img width="433" alt="image" src="https://user-images.githubusercontent.com/57356919/211577275-119a6540-61c8-44df-9931-2cd0919c0bc6.png">
 
-7. Display the bootstrap values in the Control Panel > 
+7. Display the bootstrap values in the Control Panel > Advanced > Bootstraps/ metadata > Display 
 
 <img width="440" alt="image" src="https://user-images.githubusercontent.com/57356919/211578981-79dfe6f5-92af-45cb-adb4-38701468cb70.png">
 
+8. Compare the Bootstrap values of the three trees
 
+9. Lets play around a bit in [iTol](https://itol.embl.de/help.cgi#annot) and make pretty trees :) 
 
 
 
