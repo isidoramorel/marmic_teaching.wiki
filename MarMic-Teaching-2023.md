@@ -97,7 +97,10 @@ Now for the moment of truth:
 
 <img width="440" alt="image" src="https://user-images.githubusercontent.com/57356919/211578981-79dfe6f5-92af-45cb-adb4-38701468cb70.png">
 
-8. Compare the Bootstrap values of the three trees
+8. Compare the Bootstrap values of the three trees. 
+   - What is striking? 
+   - Which gene tree has more resolution?
+   - Does this correlate to what we observed in the alignments? 
 
 9. Lets play around a bit in [iTol](https://itol.embl.de/help.cgi#annot) and make pretty trees :) 
 
