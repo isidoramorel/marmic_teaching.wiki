@@ -35,3 +35,16 @@ Let's discuss:
 * How do the alignments differ? What could be the biological mechanism behind the differences?
 * Which alignment do you think will produce a better tree and why?  
 
+It is time to infer the trees. We are going to infer a maximum likelihood tree for each one of the alignments you just obtained. 
+
+```
+mkdir output/iqtree
+cd output/iqtree
+
+iqtree -s ../align/soxb_mafft_aligned.fa -m MFP -bb 1000 -nt 4
+iqtree -s ../align/reca_mafft_aligned.fa -m MFP -bb 1000 -nt 4
+iqtree -s ../align/16s_mafft_aligned.fa -m MFP -bb 1000 -nt 4
+
+```
+
+
