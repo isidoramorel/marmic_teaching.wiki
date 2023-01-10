@@ -73,7 +73,10 @@ You should have 10 files for each alignment (30 files in total). (How do you cou
 Now for the moment of truth: 
 1. Go to [iTol](https://itol.embl.de/)
 2. Create an account
-3. Upload your `.trefile`s 
+3. Go to My Trees
+<img width="801" alt="image" src="https://user-images.githubusercontent.com/57356919/211574330-a149ac4b-9cec-431e-9758-4a45c50c0a38.png">
+
+4. Upload your `.trefile`s 
  
 
 
