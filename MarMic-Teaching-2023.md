@@ -1,5 +1,7 @@
 # ALIGNMENT AND TREES
 
+## 1. Get the data 
+
 In your home (or your preferred directory), create a directory to start playing around with trees :)
 
 ```
@@ -13,7 +15,11 @@ Copy the input directory with the selected sequences that we chose for you
 cp -r /bioinf/courses/marmic-bioinf-intro/week1/tree-tutorial/input .
 ls -R #check that directory with files were copied
 ```
+
 You should see three fasta (`.fna`) files in the `input` directory: a set of RecA sequences, a set of SoxB sequences, and a set of 16S sequences. These were extracted from a set of MAGs of lucinid clam symbionts.
+
+## 2. Align the sequences
+
 Now you are going to align these sequences, trying to keep your output organized:
 
 ```
