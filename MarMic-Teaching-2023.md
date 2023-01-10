@@ -40,6 +40,7 @@ It is time to infer the trees :) We are going to infer a maximum likelihood tree
 ```
 mkdir output/iqtree
 
+#try to write a loop instead of using these commands:
 iqtree -s output/align/soxb_mafft_aligned.fa -m MFP -bb 1000 -nt 4
 iqtree -s output/align/reca_mafft_aligned.fa -m MFP -bb 1000 -nt 4
 iqtree -s output/align/16s_mafft_aligned.fa -m MFP -bb 1000 -nt 4
