@@ -78,9 +78,10 @@ Now for the moment of truth:
 
 4. Upload your `.trefile`s (Tree Upload > Select files to upload)
 
-<img width="481" alt="image" src="https://user-images.githubusercontent.com/57356919/211574639-59782441-b673-4de6-86c1-52758f6f76d5.png">
 <img width="445" alt="image" src="https://user-images.githubusercontent.com/57356919/211574971-adc66d06-7485-4957-97e1-0fbe461ecf9c.png">
 
+5. Open one of the trees by clicking on the name
 
+<img width="1350" alt="image" src="https://user-images.githubusercontent.com/57356919/211575292-c97f8ef5-e474-4447-a569-5b04be655b6f.png">
 
 
