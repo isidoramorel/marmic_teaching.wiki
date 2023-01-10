@@ -29,3 +29,5 @@ Visualize your alignment in Aliview
 ```
 aliview output/align/soxb_mafft_aligned.fa output/align/reca_mafft_aligned.fa
 ```
+Let's discuss:
+How do the alignments look? 
