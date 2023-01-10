@@ -67,7 +67,7 @@ Now:
 * Chose one of the three alignments (16s, soxb or reca) and:
   * Skim through the `.treefile` and `.iqtree`  files (use `cat` , `nano` , `less` , etc) 
     * What can you find in each file? Tip: take a look at the [iqtree manual](http://www.iqtree.org/doc/Tutorial)
-    * Which one of these is a Newick file and what is a Newick file?
+    * What is Newick format?
     * Which substitution model did iqtree choose for the alignment? A little tip [here](http://www.iqtree.org/doc/Substitution-Models)
 
 
