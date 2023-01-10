@@ -31,4 +31,8 @@ Visualize your alignments in Aliview
 aliview output/align/soxb_mafft_aligned.fa output/align/reca_mafft_aligned.fa output/align/16s_mafft_aligned.fa
 ```
 Let's discuss:
-How do the alignments look? 
+
+How do the different alignments look? 
+How do the alignments differ and why?
+Which alignment do you think will produce a better tree and why?  
+
