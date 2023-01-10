@@ -41,6 +41,8 @@ Let's discuss:
 * How do the alignments differ? What could be the biological mechanism behind the differences?
 * Which alignment do you think will produce a better tree and why?  
 
+## 3. Infer and visualize the trees
+
 It is time to infer the trees :) We are going to infer a maximum likelihood tree for each one of the alignments you just obtained. 
 
 ```
@@ -54,5 +56,13 @@ iqtree -s output/align/16s_mafft_aligned.fa -m MFP -bb 1000 -nt 4
 mv output/align/*fa.* output/iqtree #move the iqtree output to iqtree directory
 
 ```
+Now let's take a look at the output! First, go the directory where we moved all the iqtree output, and look which files you got:
 
+```
+cd output/iqtree
+ls
+```
+
+You should have 10 files for each alignment (30 files in total).
+How do you count how many files you have for each alignment? 
 
