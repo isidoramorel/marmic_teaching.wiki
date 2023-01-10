@@ -84,8 +84,14 @@ Now for the moment of truth:
 
 <img width="1350" alt="image" src="https://user-images.githubusercontent.com/57356919/211575292-c97f8ef5-e474-4447-a569-5b04be655b6f.png">
 
-6. Re-root your tree (the outgroup is _Allochromatium vinosum_) by clicking on the branch > Tree structure > Re-root
+6a. Look at the unrooted tree by selecting Unrooted in Control panel > Mode
+<img width="423" alt="image" src="https://user-images.githubusercontent.com/57356919/211578102-b7df3588-f0a9-4aa0-9631-d4f365ca869b.png">
+
+6b. Re-root your tree (the outgroup is _Allochromatium vinosum_) by clicking on the branch > Tree structure > Re-root
 
 <img width="433" alt="image" src="https://user-images.githubusercontent.com/57356919/211577275-119a6540-61c8-44df-9931-2cd0919c0bc6.png">
+
+
+
 
 
