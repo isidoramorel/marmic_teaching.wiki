@@ -63,13 +63,12 @@ ls
 ```
 
 You should have 10 files for each alignment (30 files in total). (How do you count how many files you have for each alignment?)
+Now:
 * Chose one of the three alignments (16s, soxb or reca) and:
   * Skim through the `.treefile` and `.iqtree`  files (use `cat` , `nano` , `less` , etc) 
-
-
-
-    * Open the `.treefile` , `.iqtree` and `.log`
-
+    * What can you find in each file? Tip: take a look at the [iqtree manual](http://www.iqtree.org/doc/Tutorial)
+    * Which one of these is a Newick file and what is a Newick file?
+    * Which substitution model did iqtree choose for the alignment? A little tip [here](http://www.iqtree.org/doc/Substitution-Models)
 
 
 
