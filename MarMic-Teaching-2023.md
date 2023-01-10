@@ -36,10 +36,10 @@ Visualize your alignments in Aliview
 ```
 aliview output/align/soxb_mafft_aligned.fa output/align/reca_mafft_aligned.fa output/align/16s_mafft_aligned.fa
 ```
-Let's discuss:
+\textcolor{pink}{Let's discuss:
 * How do the different alignments look? Try to describe them.
 * How do the alignments differ? What could be the biological mechanism behind the differences?
-* Which alignment do you think will produce a better tree and why?  
+* Which alignment do you think will produce a better tree and why?}  
 
 ## 3. Infer and visualize the trees
 
