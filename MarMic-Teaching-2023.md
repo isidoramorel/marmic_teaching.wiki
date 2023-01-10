@@ -14,7 +14,7 @@ cp -r /bioinf/courses/marmic-bioinf-intro/week1/trees/input .
 ls -R #check that directory with files were copied
 ```
 You should see three fasta (`.fna`) files in the `input` directory: a set of RecA sequences, a set of SoxB sequences, and a set of 16S sequences. These were extracted from a set of MAGs of lucinid clam symbionts.
-Now you are going to align these sequences, and keep your outputs organized:
+Now you are going to align these sequences, trying to keep your output organized:
 
 ```
 mkdir output #create a directory for storing your outputs
