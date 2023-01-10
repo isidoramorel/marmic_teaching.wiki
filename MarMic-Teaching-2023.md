@@ -36,10 +36,10 @@ Visualize your alignments in Aliview
 ```
 aliview output/align/soxb_mafft_aligned.fa output/align/reca_mafft_aligned.fa output/align/16s_mafft_aligned.fa
 ```
-**Let's discuss:**
-*** How do the different alignments look? Try to describe them.**
-*** How do the alignments differ? What could be the biological mechanism behind the differences?**
-*** Which alignment do you think will produce a better tree and why?  **
+Let's discuss:
+* How do the different alignments look? Try to describe them.
+* How do the alignments differ? What could be the biological mechanism behind the differences?*
+* Which alignment do you think will produce a better tree and why?  *
 
 ## 3. Infer and visualize the trees
 
@@ -48,7 +48,7 @@ It is time to infer the trees :) We are going to infer a maximum likelihood tree
 ```
 mkdir output/iqtree
 
-**#try to write a loop instead of using these commands:**
+#try to write a loop instead of using these commands:
 iqtree -s output/align/soxb_mafft_aligned.fa -m MFP -bb 1000 -nt 4
 iqtree -s output/align/reca_mafft_aligned.fa -m MFP -bb 1000 -nt 4
 iqtree -s output/align/16s_mafft_aligned.fa -m MFP -bb 1000 -nt 4
@@ -64,5 +64,5 @@ ls
 ```
 
 You should have 10 files for each alignment (30 files in total).
-**How do you count how many files you have for each alignment? **
+How do you count how many files you have for each alignment? 
 
