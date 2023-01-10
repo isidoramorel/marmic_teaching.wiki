@@ -63,12 +63,18 @@ ls
 ```
 
 You should have 10 files for each alignment (30 files in total). (How do you count how many files you have for each alignment?)
-Now:
-* Chose one of the three alignments (16s, soxb or reca) and:
+
+* Chose one of the three gene trees (16s, soxb or reca):
   * Skim through the `.treefile` and `.iqtree`  files (use `cat` , `nano` , `less` , etc) 
     * What can you find in each file? Tip: take a look at the [iqtree manual](http://www.iqtree.org/doc/Tutorial)
     * What is Newick format?
-    * Which substitution model did iqtree choose for the alignment? A little tip [here](http://www.iqtree.org/doc/Substitution-Models)
+    * Which substitution model did iqtree choose for the alignment you chose? A little tip [here](http://www.iqtree.org/doc/Substitution-Models)
+
+Now for the moment of truth: 
+1. Go to [iTol](https://itol.embl.de/)
+2. Create an account
+3. Upload your `.trefile`s 
+ 
 
 
 
