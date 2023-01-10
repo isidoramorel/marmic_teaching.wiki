@@ -62,9 +62,10 @@ cd output/iqtree
 ls
 ```
 
-You should have 10 files for each alignment (30 files in total).
+* You should have 10 files for each alignment (30 files in total). (How do you count how many files you have for each alignment?)
+* Chose one of the three alignments (16s, soxb or reca) and:
+** bla 
 
-\color{violet}{How} do you count how many files you have for each alignment?  
 
 
 
