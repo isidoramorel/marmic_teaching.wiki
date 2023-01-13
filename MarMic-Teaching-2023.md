@@ -105,5 +105,40 @@ Now for the moment of truth:
 9. Lets play around a bit in [iTol](https://itol.embl.de/help.cgi#annot) and make pretty trees :) 
 
 
+# SCRIPTING AND LOOPS
+
+## Exercises and respective solutions
+
+### Ex1
+
+```
+#! /bin/bash
+
+#create new file with touch
+touch name.txt
+
+#print your name and redirect output to name.txt
+echo "Isidora" > name.txt
+
+#create new file with touch
+touch message_date.txt
+
+#print current date with echo and redirect output to message_date.txt
+echo "Written on 11.01.23 at 16:14" > message_date.txt
+
+#create variable with date command
+print_date=$(date)
+
+#print variable with echo and redirect output to message_date.txt
+echo "Read on $print_date" >> message_date.txt
+
+#print your message with echo and redirect output to message_date.txt
+echo "Hola Isi from the future" >> message_date.txt
+
+#create a directory in your home and move the new files
+mkdir ~/ex1
+mv message_date.txt ~/ex1
+mv name.txt ~/ex1
+```
 
 
