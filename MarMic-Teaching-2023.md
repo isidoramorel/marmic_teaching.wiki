@@ -145,4 +145,129 @@ mv message_date.txt ~/ex1
 mv name.txt ~/ex1
 ```
 
+### Ex2
 
+Create a folder and pull all the sequences with a specific prefix in the name into that folder. 
+
+```
+mkdir R1_001
+for f in *_R1_001.fa; do mv $f R1_001; done
+```
+
+### Ex3
+
+Count the headers of file xy: 
+
+```
+for f in *_R1_001.fa; do grep -c ">" $f; done
+```
+
+### Ex4
+
+Create directories for R1 and R2 and move the R1 file to R1 directory and R2 files to R2 directory.
+
+```
+for r in R1 R2; 
+do mkdir $r
+mv *${r}_001.fa $r; 
+done
+```
+
+### Ex5
+
+High performance computing servers (HPCs) often have very strict policies about data storage. For them, it is expensive to store and back up a lot of data. Computation is much cheaper these days than storage. It is recommended that you create a working directory for each job you are running. You will do all your calculations in that temporary directory, download the relevant results, and then delete all the rest. To enforce this practice, IT or server managers will delete all your files when they reach a specific age.
+If you want to protect your data from getting old, you can apply the following life hack:
+Touch all the files in your working directory to keep them young. Additionally, you need to recursively go into all the downstream directories too and touch all the files there as well.
+Please write this life hack.
+
+Here are some tools/commands you might need:
+`find`
+`touch`
+`.
+
+```
+# First, just play with “find” to understand how it works:
+
+find interesting/directory/ -type f
+
+-type f == file
+
+# If you want to search in your current directory and all the directories underneath it, just type “.” for the first argument after find.
+# The output of the find command gives you all the files your command will be applied to
+# Now run ls -l to see the “old” modification dates of all your files.
+
+ls -l
+
+# Now use piping!
+
+find interesting/directory/ -type f | touch
+
+find . -type f | touch
+```
+
+--> PIPING DOES NOT WORK WITH FIND COMMAND!
+There is a difference between standard input and command line.
+The files you list after touch (BTW; this would also apply to “rm”) are arguments and are made available through a special variable called argv internally. The standard input looks to stdin to find a file (standard input).
+Touch takes its arguments from the command line but ignores standard input. You can pipe anything to it you like; it’ll just throw that data away. That’s where xargs comes in handy. It reads lines on standard input and turns them into command-line arguments, so you can effectively pipe data to the command line of another program. It’s a neat trick.
+
+```
+find . -type f | xargs touch
+```
+
+the most elegant solution:
+
+```
+find . -type f -exec touch {} +
+```
+OR
+```
+find . -type f -exec touch {} \
+``` 
+the \; is to end the -exec command.
+the + indicates that find should group as many file names as convenient into a single command invocation
+
+check with ls -l if it worked.
+```
+ls -l
+```
+
+### Ex6
+
+In folder xy are Illumina files with names like 5766_A_clam.fa until 5766_H_clam.fa.
+Rename all files and add either blablabla or the current date to the filename. 
+
+```
+libs=$(echo 5766_{A..H})
+
+for i in $libs; do mv ${i}_clam.fa blablabla-${i}_clam.fa; done
+```
+
+OR
+
+```
+libs=$(echo 5766_{A..H})
+day=$(date +%F)
+
+for i in $libs; do mv ${i}_clam.fa ${day}-${i}_clam.fa; done
+```
+
+### Laetitias advanced slurm exercise
+```
+for f in *_R1_001.fastq.gz; do sbatch your_new_bash_script.sh $f ${f%*R1*}R2_001.fastq.gz; done
+```
+
+```
+#!/bin/bash
+#
+#SBATCH --job-name filtering
+#SBATCH --partition=basic
+#SBATCH --cpus-per-task=8
+#SBATCH --mem=1000
+#SBATCH --output=fastq_filtering-%j.out
+#SBATCH --error=fastq_filtering-%j.err
+#usage
+# for f in *_R1_001.fastq.gz; do sbatch /scratch/clamchatka/trans_isthmus/metagenomes/filter_working.sh $f ${f%*R1*}R2_001.fastq.gz; done
+module load bbmap/37.61
+# filter fastq with bbduk - check for adapters and phiX contamination, trim sequences by q=15 and require at least 149 bases.
+bbduk.sh -Xmx1g in1=${1%%.gz} in2=${2%%.gz} out1=${1}.adapterclean1.fastq out2=${2}.adapterclean2.fastq ref=/apps/bbmap/37.61/resources/adapters.fa ktrim=r k=21 mink=11 hdist=2 tpe tbo
+```
