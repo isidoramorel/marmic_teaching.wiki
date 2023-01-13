@@ -110,6 +110,10 @@ Now for the moment of truth:
 ## Exercises and respective solutions
 
 ### Ex1
+Write a script: 
+* create two text files 
+  * write your name into the first text file 
+  * print the current date in the second file and write a little message to your future self :)
 
 ```
 #! /bin/bash
