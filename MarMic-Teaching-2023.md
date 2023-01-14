@@ -90,31 +90,36 @@ High performance computing servers (HPCs) often have very strict policies about 
 If you want to protect your data from getting old, you can apply the following life hack:
 Touch all the files in your working directory to keep them young. Additionally, you need to recursively go into all the downstream directories too and touch all the files there as well.
 Please write this life hack.
+<br/>
+First, just play with “find” to understand how it works:    
 
 ```
-# First, just play with “find” to understand how it works:
-
 find interesting/directory/ -type f
+```
 
 -type f == file
 
-# If you want to search in your current directory and all the directories underneath it, just type “.” for the first argument after find.
-# The output of the find command gives you all the files your command will be applied to
-# Now run ls -l to see the “old” modification dates of all your files.
+- If you want to search in your current directory and all the directories underneath it, just type “.” for the first argument after find.  
+- The output of the find command gives you all the files your command will be applied to
+- Now run ls -l to see the “old” modification dates of all your files.
 
+```
 ls -l
+```
 
-# Now use piping!
+Now use piping!    
 
+```
 find interesting/directory/ -type f | touch
-
+```
+```
 find . -type f | touch
 ```
 
---> PIPING DOES NOT WORK WITH FIND COMMAND!
-There is a difference between standard input and command line.
-The files you list after touch (BTW; this would also apply to “rm”) are arguments and are made available through a special variable called argv internally. The standard input looks to stdin to find a file (standard input).
-Touch takes its arguments from the command line but ignores standard input. You can pipe anything to it you like; it’ll just throw that data away. That’s where xargs comes in handy. It reads lines on standard input and turns them into command-line arguments, so you can effectively pipe data to the command line of another program. It’s a neat trick.
+--> PIPING DOES NOT WORK WITH FIND COMMAND!    
+There is a difference between standard input and command line.    
+The files you list after touch (BTW; this would also apply to “rm”) are arguments and are made available through a special variable called argv internally. The standard input looks to stdin to find a file (standard input).    
+Touch takes its arguments from the command line but ignores standard input. You can pipe anything to it you like; it’ll just throw that data away. That’s where xargs comes in handy. It reads lines on standard input and turns them into command-line arguments, so you can effectively pipe data to the command line of another program. It’s a neat trick.    
 
 ```
 find . -type f | xargs touch
@@ -129,8 +134,8 @@ OR
 ```
 find . -type f -exec touch {} \
 ``` 
-the \; is to end the -exec command.
-the + indicates that find should group as many file names as convenient into a single command invocation
+the "backslash" is to end the -exec command.
+the "plus" indicates that find should group as many file names as convenient into a single command invocation    
 
 check with ls -l if it worked.
 ```
