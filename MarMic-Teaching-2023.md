@@ -2,11 +2,9 @@
 
 ## Exercises and respective solutions
 
-### Exercise 1: 
-Write a script: 
-* create two text files 
-  * write your name into the first text file 
-  * print the current date in the second file and write a little message to your future self :)
+### Exercise 1:     
+Writing a bash script:     
+Write a bash script that allows you to create a new directory in your home folder. Inside that directory, there should be two text files. One text file contains your name and in the other text file, there is a little message you write about our lives today to be read by a person in 200 years from now. Also in the second text file, you have to add date and time manually. Furthermore, you add a command that will print the date and time every time when somebody runs the bash script.     
 
 ```
 #! /bin/bash
