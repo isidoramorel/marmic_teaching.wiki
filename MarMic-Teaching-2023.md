@@ -2,7 +2,7 @@
 
 ## Exercises and respective solutions
 
-### Ex1
+### Exercise 1: 
 Write a script: 
 * create two text files 
   * write your name into the first text file 
