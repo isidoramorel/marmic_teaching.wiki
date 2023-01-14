@@ -7,7 +7,7 @@ Writing a bash script:
 Write a bash script that allows you to create a new directory in your home folder. Inside that directory, there should be two text files. One text file contains your name and in the other text file, there is a little message you write about our lives today to be read by a person in 200 years from now. Also in the second text file, you have to add date and time manually. Furthermore, you add a command that will print the date and time every time when somebody runs the bash script.     
 
 ```
-#! /bin/bash
+#!/bin/bash
 
 #create new file with touch
 touch name.txt
@@ -36,7 +36,7 @@ mv message_date.txt ~/ex1
 mv name.txt ~/ex1
 ```
 
-### Ex2
+### Exercise 2.1
 
 Create a folder and pull all the sequences with a specific prefix in the name into that folder. 
 
@@ -45,15 +45,15 @@ mkdir R1_001
 for f in *_R1_001.fa; do mv $f R1_001; done
 ```
 
-### Ex3
+### Exercise 2.2
 
-Count the headers of file xy: 
+Count the headers of files: 
 
 ```
 for f in *_R1_001.fa; do grep -c ">" $f; done
 ```
 
-### Ex4
+### Exercise 2.3
 
 Create directories for R1 and R2 and move the R1 file to R1 directory and R2 files to R2 directory.
 
@@ -64,17 +64,12 @@ mv *${r}_001.fa $r;
 done
 ```
 
-### Ex5
+### Exercise 3
 
 High performance computing servers (HPCs) often have very strict policies about data storage. For them, it is expensive to store and back up a lot of data. Computation is much cheaper these days than storage. It is recommended that you create a working directory for each job you are running. You will do all your calculations in that temporary directory, download the relevant results, and then delete all the rest. To enforce this practice, IT or server managers will delete all your files when they reach a specific age.
 If you want to protect your data from getting old, you can apply the following life hack:
 Touch all the files in your working directory to keep them young. Additionally, you need to recursively go into all the downstream directories too and touch all the files there as well.
 Please write this life hack.
-
-Here are some tools/commands you might need:
-`find`
-`touch`
-`.
 
 ```
 # First, just play with “find” to understand how it works:
