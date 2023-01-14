@@ -64,7 +64,27 @@ mv *${r}_001.fa $r;
 done
 ```
 
-### Exercise 3
+### Exercise 3    
+
+In folder xy are Illumina files with names like 5766_A_clam.fa until 5766_H_clam.fa.
+Rename all files and add either blablabla or the current date to the filename. 
+
+```
+libs=$(echo 5766_{A..H})
+
+for i in $libs; do mv ${i}_clam.fa blablabla-${i}_clam.fa; done
+```
+
+OR
+
+```
+libs=$(echo 5766_{A..H})
+day=$(date +%F)
+
+for i in $libs; do mv ${i}_clam.fa ${day}-${i}_clam.fa; done
+```
+
+### Exercise 4
 
 High performance computing servers (HPCs) often have very strict policies about data storage. For them, it is expensive to store and back up a lot of data. Computation is much cheaper these days than storage. It is recommended that you create a working directory for each job you are running. You will do all your calculations in that temporary directory, download the relevant results, and then delete all the rest. To enforce this practice, IT or server managers will delete all your files when they reach a specific age.
 If you want to protect your data from getting old, you can apply the following life hack:
@@ -117,27 +137,10 @@ check with ls -l if it worked.
 ls -l
 ```
 
-### Ex6
+### Surplus exercise
+*STILL NEEDS AN ANSWER*   
 
-In folder xy are Illumina files with names like 5766_A_clam.fa until 5766_H_clam.fa.
-Rename all files and add either blablabla or the current date to the filename. 
-
-```
-libs=$(echo 5766_{A..H})
-
-for i in $libs; do mv ${i}_clam.fa blablabla-${i}_clam.fa; done
-```
-
-OR
-
-```
-libs=$(echo 5766_{A..H})
-day=$(date +%F)
-
-for i in $libs; do mv ${i}_clam.fa ${day}-${i}_clam.fa; done
-```
-
-### Laetitias advanced slurm exercise
+### Laetitias advanced slurm exercise    
 ```
 for f in *_R1_001.fastq.gz; do sbatch your_new_bash_script.sh $f ${f%*R1*}R2_001.fastq.gz; done
 ```
