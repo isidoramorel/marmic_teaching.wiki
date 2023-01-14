@@ -38,7 +38,7 @@ mv name.txt ~/ex1
 
 ### Exercise 2.1
 
-Create a folder and pull all the sequences with a specific prefix in the name into that folder. 
+Create a folder and pull all the sequences with a specific prefix in their name into that folder. 
 
 ```
 mkdir R1_001
