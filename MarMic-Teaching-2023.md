@@ -140,11 +140,7 @@ ls -l
 ### Surplus exercise
 *STILL NEEDS AN ANSWER*   
 
-### Laetitias advanced slurm exercise    
-```
-for f in *_R1_001.fastq.gz; do sbatch your_new_bash_script.sh $f ${f%*R1*}R2_001.fastq.gz; done
-```
-
+### SLURM Exercise 
 ```
 #!/bin/bash
 #
@@ -159,6 +155,11 @@ for f in *_R1_001.fastq.gz; do sbatch your_new_bash_script.sh $f ${f%*R1*}R2_001
 module load bbmap/37.61
 # filter fastq with bbduk - check for adapters and phiX contamination, trim sequences by q=15 and require at least 149 bases.
 bbduk.sh -Xmx1g in1=${1%%.gz} in2=${2%%.gz} out1=${1}.adapterclean1.fastq out2=${2}.adapterclean2.fastq ref=/apps/bbmap/37.61/resources/adapters.fa ktrim=r k=21 mink=11 hdist=2 tpe tbo
+```
+
+### Advanced SLURM Exercise    
+```
+for f in *_R1_001.fastq.gz; do sbatch your_new_bash_script.sh $f ${f%*R1*}R2_001.fastq.gz; done
 ```
 
 
