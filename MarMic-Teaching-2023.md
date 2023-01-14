@@ -47,7 +47,7 @@ for f in *_R1_001.fa; do mv $f R1_001; done
 
 ### Exercise 2.2
 
-Count the headers of files: 
+Count the headers of files. 
 
 ```
 for f in *_R1_001.fa; do grep -c ">" $f; done
