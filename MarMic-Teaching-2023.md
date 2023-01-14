@@ -151,8 +151,9 @@ ls -l
 #SBATCH --output=fastq_filtering-%j.out
 #SBATCH --error=fastq_filtering-%j.err
 #usage
-# for f in *_R1_001.fastq.gz; do sbatch /scratch/clamchatka/trans_isthmus/metagenomes/filter_working.sh $f ${f%*R1*}R2_001.fastq.gz; done
+
 module load bbmap/37.61
+
 # filter fastq with bbduk - check for adapters and phiX contamination, trim sequences by q=15 and require at least 149 bases.
 bbduk.sh -Xmx1g in1=${1%%.gz} in2=${2%%.gz} out1=${1}.adapterclean1.fastq out2=${2}.adapterclean2.fastq ref=/apps/bbmap/37.61/resources/adapters.fa ktrim=r k=21 mink=11 hdist=2 tpe tbo
 ```
@@ -160,6 +161,24 @@ bbduk.sh -Xmx1g in1=${1%%.gz} in2=${2%%.gz} out1=${1}.adapterclean1.fastq out2=$
 ### Advanced SLURM Exercise    
 ```
 for f in *_R1_001.fastq.gz; do sbatch your_new_bash_script.sh $f ${f%*R1*}R2_001.fastq.gz; done
+```
+
+```
+#!/bin/bash
+#
+#SBATCH --job-name filtering
+#SBATCH --partition=basic
+#SBATCH --cpus-per-task=8
+#SBATCH --mem=1000
+#SBATCH --output=fastq_filtering-%j.out
+#SBATCH --error=fastq_filtering-%j.err
+#usage
+# for f in *_R1_001.fastq.gz; do sbatch /scratch/clamchatka/trans_isthmus/metagenomes/filter_working.sh $f ${f%*R1*}R2_001.fastq.gz; done
+
+module load bbmap/37.61
+
+# filter fastq with bbduk - check for adapters and phiX contamination, trim sequences by q=15 and require at least 149 bases.
+bbduk.sh -Xmx1g in1=${1%%.gz} in2=${2%%.gz} out1=${1}.adapterclean1.fastq out2=${2}.adapterclean2.fastq ref=/apps/bbmap/37.61/resources/adapters.fa ktrim=r k=21 mink=11 hdist=2 tpe tbo
 ```
 
 
