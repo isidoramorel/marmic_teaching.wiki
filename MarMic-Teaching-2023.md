@@ -100,8 +100,9 @@ find interesting/directory/ -type f
 -type f == file
 
 - If you want to search in your current directory and all the directories underneath it, just type “.” for the first argument after find.  
-- The output of the find command gives you all the files your command will be applied to
-- Now run ls -l to see the “old” modification dates of all your files.
+- The output of the find command gives you all the files your command will be applied to.
+
+Now run ls -l to see the “old” modification dates of all your files.
 
 ```
 ls -l
