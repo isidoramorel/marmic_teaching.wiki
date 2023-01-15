@@ -191,7 +191,7 @@ bbduk.sh -Xmx1g in1=${1%%.gz} in2=${2%%.gz} out1=${1}.adapterclean1.fastq out2=$
 
 ```
 #!/bin/bash
-list=$(ls /bioinf/databases/ncbi/nr-20170215 | grep nr | cut -f1,2 -d'.' | uniq | head -n85) ; for each in $list; do blastp -db /bioinf/databases/ncbi/nr-20170215/${each} -query random_aa.faa -max_target_seqs 6 -max_hsps 1 -num_threads 4; done >> random_sequence_aa_out_v1.txt
+list=$(ls /bioinf/databases/ncbi/nr-20170215 | grep nr | cut -f1,2 -d'.' | uniq | head -n85) ; for each in $list; do blastp -db /bioinf/databases/ncbi/nr-20170215/${each} -query mysterious_and_translated.faa -max_target_seqs 6 -max_hsps 1 -num_threads 4; done >> mysterious_sequence_aa_out_v1.txt
 ```
 Ideally, you run this in screen.    
 
