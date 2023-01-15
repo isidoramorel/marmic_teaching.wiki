@@ -187,6 +187,14 @@ module load bbmap/37.61
 bbduk.sh -Xmx1g in1=${1%%.gz} in2=${2%%.gz} out1=${1}.adapterclean1.fastq out2=${2}.adapterclean2.fastq ref=/apps/bbmap/37.61/resources/adapters.fa ktrim=r k=21 mink=11 hdist=2 tpe tbo
 ```
 
+# Advanced BLAST exercise
+
+```
+#!/bin/bash
+list=$(ls /bioinf/databases/ncbi/nr-20170215 | grep nr | cut -f1,2 -d'.' | uniq | head -n85) ; for each in $list; do blastp -db /bioinf/databases/ncbi/nr-20170215/${each} -query random_aa.faa -max_target_seqs 6 -max_hsps 1 -num_threads 4; done >> random_sequence_aa_out_v1.txt
+```
+Ideally, you run this in screen.    
+
 
 # ALIGNMENT AND TREES
 
