@@ -64,25 +64,39 @@ mv *${r}_001.fa $r;
 done
 ```
 
-### Exercise 3    
+### Exercise 3.1    
 
-In folder xy are Illumina files with names like 5766_A_clam.fa until 5766_H_clam.fa.
-Rename all files and add either blablabla or the current date to the filename. 
+In the folder /bioinf/courses/marmic-bioinf-intro/week1/Illumina_raw you can find the following Illumina sequencing raw reads:
+<img width="1044" alt="image" src="https://user-images.githubusercontent.com/95874560/212557966-08a13e04-c571-4585-bc58-ec6a887ceb86.png">
+
+To make following work with these files easier, we would like to rename them. Since we are a bit lazy and doing that manually at some point with >50 files is just a big pain, we'd love to use a loop here. 
+
+1. Please copy all files into a new folder ( `mkdir`) in your home directory. 
+
+--- insert explanation of raw read names ---
+
+2. Relevant information of the name are the library and the R1/ R2. 
+3. Please rename the reads in a way that we have the library name and the read direction in the filename. 
 
 ```
-libs=$(echo 5766_{A..H})
+libs=$(echo 5278_B 5278_E 5278_L 5278_U)
 
-for i in $libs; do mv ${i}_clam.fa blablabla-${i}_clam.fa; done
+for i in libs; do ${i}*_R1_001.fastq.gz ${i}_R1.fastq.gz; done
+for i in libs; do ${i}*_R2_001.fastq.gz ${i}_R2.fastq.gz; done
 ```
 
-OR
+### Exercize 3.2
+
+Now, we would like to add the current date to the filename to make it easier to remember, when we worked with them. 
 
 ```
-libs=$(echo 5766_{A..H})
+libs=$(echo 5278_B 5278_E 5278_L 5278_U)
 day=$(date +%F)
 
-for i in $libs; do mv ${i}_clam.fa ${day}-${i}_clam.fa; done
+for i in $libs; do mv ${i}_R1.fastq.gz ${day}-${i}_R1.fastq.gz; done
+for i in $libs; do mv ${i}_R2.fastq.gz ${day}-${i}_R2.fastq.gz; done
 ```
+
 
 ### Exercise 4
 
