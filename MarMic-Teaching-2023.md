@@ -93,8 +93,8 @@ Now, we would like to add the current date to the filename to make it easier to 
 libs=$(echo 5278_B 5278_E 5278_L 5278_U)
 day=$(date +%F)
 
-for i in $libs; do mv ${i}_R1.fastq.gz ${day}-${i}_R1.fastq.gz; done
-for i in $libs; do mv ${i}_R2.fastq.gz ${day}-${i}_R2.fastq.gz; done
+for i in $libs; do mv ${i}_R1.fastq.gz ${day}_${i}_R1.fastq.gz; done
+for i in $libs; do mv ${i}_R2.fastq.gz ${day}_${i}_R2.fastq.gz; done
 ```
 
 
