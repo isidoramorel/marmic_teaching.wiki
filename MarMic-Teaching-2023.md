@@ -158,7 +158,12 @@ ls -l
 ```
 
 ### Surplus exercise
-*STILL NEEDS AN ANSWER*   
+
+```
+for FILE in *.txt;
+do mv ${FILE} ${DAY}-${FILE} ; 
+done 
+```
 
 ### SLURM Exercise 
 ```
