@@ -85,7 +85,7 @@ for i in libs; do ${i}*_R1_001.fastq.gz ${i}_R1.fastq.gz; done
 for i in libs; do ${i}*_R2_001.fastq.gz ${i}_R2.fastq.gz; done
 ```
 
-### Exercize 3.2
+### Exercise 3.2
 
 Now, we would like to add the current date to the filename to make it easier to remember, when we worked with them. 
 
